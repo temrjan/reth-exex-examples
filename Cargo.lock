@@ -6003,6 +6003,8 @@ dependencies = [
  "reth-node-api",
  "reth-node-ethereum",
  "reth-primitives-traits",
+ "reth-provider",
+ "reth-stages-types",
  "reth-testing-utils",
  "reth-tracing",
  "rusqlite",
